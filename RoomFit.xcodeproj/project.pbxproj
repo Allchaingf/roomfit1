@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3A5702AF2FC46DCA00823163 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702AE2FC46DCA00823163 /* Assets.xcassets */; };
+		3A5702B22FC46DCA00823163 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */; };
+		3A5702DE2FC46EC200823163 /* BUILD_INSTRUCTIONS.md in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */; };
+		3A5702DF2FC46EC200823163 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702BE2FC46EC200823163 /* Stores.swift */; };
+		3A5702E02FC46EC200823163 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C22FC46EC200823163 /* AppState.swift */; };
+		3A5702E12FC46EC200823163 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C32FC46EC200823163 /* RootView.swift */; };
+		3A5702E22FC46EC200823163 /* RoomFitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C42FC46EC200823163 /* RoomFitApp.swift */; };
+		3A5702E32FC46EC200823163 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C62FC46EC200823163 /* DesignSystem.swift */; };
+		3A5702E42FC46EC200823163 /* FitCheckAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */; };
+		3A5702E52FC46EC200823163 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C92FC46EC200823163 /* Models.swift */; };
+		3A5702E62FC46EC200823163 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CB2FC46EC200823163 /* Components.swift */; };
+		3A5702E72FC46EC200823163 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CD2FC46EC200823163 /* MainTabView.swift */; };
+		3A5702E82FC46EC200823163 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CF2FC46EC200823163 /* SettingsView.swift */; };
+		3A5702E92FC46EC200823163 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D12FC46EC200823163 /* SplashView.swift */; };
+		3A5702EC2FC46EC200823163 /* FitCheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D72FC46EC200823163 /* FitCheckView.swift */; };
+		3A5702ED2FC46EC200823163 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D92FC46EC200823163 /* DashboardView.swift */; };
+		3A5702EE2FC46EC200823163 /* RoomsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702DB2FC46EC200823163 /* RoomsView.swift */; };
+		3A5702F12FC4709B00823163 /* OnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F02FC4709B00823163 /* OnboardingViews.swift */; };
+		3A5702F32FC470AC00823163 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F22FC470AC00823163 /* ProjectsView.swift */; };
+		3A5702F52FC470BB00823163 /* TasksAndMoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */; };
+		3A57EECF2FE0305F0067F72B /* codemagic.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 3A57EECE2FE0305F0067F72B /* codemagic.yaml */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3A5702A72FC46DC700823163 /* RoomFit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoomFit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A5702AE2FC46DCA00823163 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3A5702B82FC46DF100823163 /* Room Fit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Room Fit.entitlements"; sourceTree = "<group>"; };
+		3A5702B92FC46DF800823163 /* Room-Fit-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Room-Fit-Info.plist"; sourceTree = SOURCE_ROOT; };
+		3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = BUILD_INSTRUCTIONS.md; sourceTree = "<group>"; };
+		3A5702BE2FC46EC200823163 /* Stores.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Stores.swift; sourceTree = "<group>"; };
+		3A5702C22FC46EC200823163 /* AppState.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		3A5702C32FC46EC200823163 /* RootView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3A5702C42FC46EC200823163 /* RoomFitApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoomFitApp.swift; sourceTree = "<group>"; };
+		3A5702C62FC46EC200823163 /* DesignSystem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FitCheckAnalyzer.swift; sourceTree = "<group>"; };
+		3A5702C92FC46EC200823163 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3A5702CB2FC46EC200823163 /* Components.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		3A5702CD2FC46EC200823163 /* MainTabView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3A5702CF2FC46EC200823163 /* SettingsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3A5702D12FC46EC200823163 /* SplashView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3A5702D72FC46EC200823163 /* FitCheckView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FitCheckView.swift; sourceTree = "<group>"; };
+		3A5702D92FC46EC200823163 /* DashboardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3A5702DB2FC46EC200823163 /* RoomsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoomsView.swift; sourceTree = "<group>"; };
+		3A5702F02FC4709B00823163 /* OnboardingViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = OnboardingViews.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Onboarding/OnboardingViews.swift"; sourceTree = "<group>"; };
+		3A5702F22FC470AC00823163 /* ProjectsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProjectsView.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Projects/ProjectsView.swift"; sourceTree = "<group>"; };
+		3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = TasksAndMoreViews.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Tasks/TasksAndMoreViews.swift"; sourceTree = "<group>"; };
+		3A57EECE2FE0305F0067F72B /* codemagic.yaml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.yaml; path = codemagic.yaml; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A5702A42FC46DC700823163 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A57029E2FC46DC700823163 = {
+			isa = PBXGroup;
+			children = (
+				3A57EECE2FE0305F0067F72B /* codemagic.yaml */,
+				3A5702A92FC46DC700823163 /* Room Fit */,
+				3A5702A82FC46DC700823163 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A5702A82FC46DC700823163 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702A72FC46DC700823163 /* RoomFit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3A5702A92FC46DC700823163 /* Room Fit */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702B92FC46DF800823163 /* Room-Fit-Info.plist */,
+				3A5702B82FC46DF100823163 /* Room Fit.entitlements */,
+				3A5702BA2FC46EC200823163 /* RoomFit */,
+				3A5702AE2FC46DCA00823163 /* Assets.xcassets */,
+				3A5702B02FC46DCA00823163 /* Preview Content */,
+			);
+			path = "Room Fit";
+			sourceTree = "<group>";
+		};
+		3A5702B02FC46DCA00823163 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3A5702BA2FC46EC200823163 /* RoomFit */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */,
+				3A5702BC2FC46EC200823163 /* RoomFit */,
+			);
+			path = RoomFit;
+			sourceTree = "<group>";
+		};
+		3A5702BC2FC46EC200823163 /* RoomFit */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BD2FC46EC200823163 /* ViewModels */,
+				3A5702BF2FC46EC200823163 /* {App,Models,ViewModels,Views */,
+				3A5702C12FC46EC200823163 /* App */,
+				3A5702C52FC46EC200823163 /* Utils */,
+				3A5702C82FC46EC200823163 /* Models */,
+				3A5702CA2FC46EC200823163 /* Components */,
+				3A5702CC2FC46EC200823163 /* Views */,
+			);
+			path = RoomFit;
+			sourceTree = "<group>";
+		};
+		3A5702BD2FC46EC200823163 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BE2FC46EC200823163 /* Stores.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3A5702BF2FC46EC200823163 /* {App,Models,ViewModels,Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C02FC46EC200823163 /* {Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components} */,
+			);
+			path = "{App,Models,ViewModels,Views";
+			sourceTree = "<group>";
+		};
+		3A5702C02FC46EC200823163 /* {Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components} */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "{Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components}";
+			sourceTree = "<group>";
+		};
+		3A5702C12FC46EC200823163 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C22FC46EC200823163 /* AppState.swift */,
+				3A5702C32FC46EC200823163 /* RootView.swift */,
+				3A5702C42FC46EC200823163 /* RoomFitApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3A5702C52FC46EC200823163 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C62FC46EC200823163 /* DesignSystem.swift */,
+				3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		3A5702C82FC46EC200823163 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C92FC46EC200823163 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3A5702CA2FC46EC200823163 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CB2FC46EC200823163 /* Components.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		3A5702CC2FC46EC200823163 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CD2FC46EC200823163 /* MainTabView.swift */,
+				3A5702CE2FC46EC200823163 /* Settings */,
+				3A5702D02FC46EC200823163 /* Splash */,
+				3A5702D22FC46EC200823163 /* Tasks */,
+				3A5702D42FC46EC200823163 /* Projects */,
+				3A5702D62FC46EC200823163 /* FitCheck */,
+				3A5702D82FC46EC200823163 /* Dashboard */,
+				3A5702DA2FC46EC200823163 /* Rooms */,
+				3A5702DC2FC46EC200823163 /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3A5702CE2FC46EC200823163 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CF2FC46EC200823163 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3A5702D02FC46EC200823163 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D12FC46EC200823163 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		3A5702D22FC46EC200823163 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		3A5702D42FC46EC200823163 /* Projects */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F22FC470AC00823163 /* ProjectsView.swift */,
+			);
+			path = Projects;
+			sourceTree = "<group>";
+		};
+		3A5702D62FC46EC200823163 /* FitCheck */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D72FC46EC200823163 /* FitCheckView.swift */,
+			);
+			path = FitCheck;
+			sourceTree = "<group>";
+		};
+		3A5702D82FC46EC200823163 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D92FC46EC200823163 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		3A5702DA2FC46EC200823163 /* Rooms */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702DB2FC46EC200823163 /* RoomsView.swift */,
+			);
+			path = Rooms;
+			sourceTree = "<group>";
+		};
+		3A5702DC2FC46EC200823163 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F02FC4709B00823163 /* OnboardingViews.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A5702A62FC46DC700823163 /* RoomFit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A5702B52FC46DCA00823163 /* Build configuration list for PBXNativeTarget "RoomFit" */;
+			buildPhases = (
+				3A5702A32FC46DC700823163 /* Sources */,
+				3A5702A42FC46DC700823163 /* Frameworks */,
+				3A5702A52FC46DC700823163 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RoomFit;
+			productName = "Room Fit";
+			productReference = 3A5702A72FC46DC700823163 /* RoomFit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A57029F2FC46DC700823163 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					3A5702A62FC46DC700823163 = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+				};
+			};
+			buildConfigurationList = 3A5702A22FC46DC700823163 /* Build configuration list for PBXProject "RoomFit" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A57029E2FC46DC700823163;
+			productRefGroup = 3A5702A82FC46DC700823163 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A5702A62FC46DC700823163 /* RoomFit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A5702A52FC46DC700823163 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A5702DE2FC46EC200823163 /* BUILD_INSTRUCTIONS.md in Resources */,
+				3A5702B22FC46DCA00823163 /* Preview Assets.xcassets in Resources */,
+				3A5702AF2FC46DCA00823163 /* Assets.xcassets in Resources */,
+				3A57EECF2FE0305F0067F72B /* codemagic.yaml in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A5702A32FC46DC700823163 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A5702E42FC46EC200823163 /* FitCheckAnalyzer.swift in Sources */,
+				3A5702F12FC4709B00823163 /* OnboardingViews.swift in Sources */,
+				3A5702F52FC470BB00823163 /* TasksAndMoreViews.swift in Sources */,
+				3A5702F32FC470AC00823163 /* ProjectsView.swift in Sources */,
+				3A5702E92FC46EC200823163 /* SplashView.swift in Sources */,
+				3A5702E62FC46EC200823163 /* Components.swift in Sources */,
+				3A5702EC2FC46EC200823163 /* FitCheckView.swift in Sources */,
+				3A5702E72FC46EC200823163 /* MainTabView.swift in Sources */,
+				3A5702EE2FC46EC200823163 /* RoomsView.swift in Sources */,
+				3A5702ED2FC46EC200823163 /* DashboardView.swift in Sources */,
+				3A5702E22FC46EC200823163 /* RoomFitApp.swift in Sources */,
+				3A5702E32FC46EC200823163 /* DesignSystem.swift in Sources */,
+				3A5702E82FC46EC200823163 /* SettingsView.swift in Sources */,
+				3A5702DF2FC46EC200823163 /* Stores.swift in Sources */,
+				3A5702E02FC46EC200823163 /* AppState.swift in Sources */,
+				3A5702E12FC46EC200823163 /* RootView.swift in Sources */,
+				3A5702E52FC46EC200823163 /* Models.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3A5702B32FC46DCA00823163 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3A5702B42FC46DCA00823163 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3A5702B62FC46DCA00823163 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Room Fit/Room Fit.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Room Fit/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Room-Fit-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nastingfitroom.Room-Fit";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3A5702B72FC46DCA00823163 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Room Fit/Room Fit.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Room Fit/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Room-Fit-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.nastingfitroom.Room-Fit";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A5702A22FC46DC700823163 /* Build configuration list for PBXProject "RoomFit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A5702B32FC46DCA00823163 /* Debug */,
+				3A5702B42FC46DCA00823163 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A5702B52FC46DCA00823163 /* Build configuration list for PBXNativeTarget "RoomFit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A5702B62FC46DCA00823163 /* Debug */,
+				3A5702B72FC46DCA00823163 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3A57029F2FC46DC700823163 /* Project object */;
+}
