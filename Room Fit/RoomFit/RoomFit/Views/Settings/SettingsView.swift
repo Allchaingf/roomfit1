@@ -3,6 +3,11 @@ import UserNotifications
 
 struct SettingsView: View {
     @EnvironmentObject var appState: AppState
+    @EnvironmentObject var projectStore: ProjectStore
+    @EnvironmentObject var roomStore: RoomStore
+    @EnvironmentObject var taskStore: TaskStore
+    @EnvironmentObject var recordStore: RecordStore
+    @EnvironmentObject var photoStore: PhotoStore
     @State private var notifyDeadlines = false
     @State private var notifyWeekly = false
     @State private var notifyWarnings = false
@@ -167,8 +172,21 @@ struct SettingsView: View {
     }
 
     private func clearAllData() {
-        let keys = ["rf_projects", "rf_rooms", "rf_layouts", "rf_tasks", "rf_photos", "rf_records", "rf_furniture_library"]
-        keys.forEach { UserDefaults.standard.removeObject(forKey: $0) }
+        // Clear the live stores so the UI updates immediately, then persist the
+        // empty state. Resetting only UserDefaults left stale data in memory that
+        // would get re-saved on the next mutation.
+        projectStore.projects = []
+        roomStore.rooms = []
+        roomStore.layouts = []
+        taskStore.tasks = []
+        recordStore.records = []
+        photoStore.photos = []
+        projectStore.save()
+        roomStore.saveRooms()
+        roomStore.saveLayouts()
+        taskStore.save()
+        recordStore.save()
+        photoStore.save()
         withAnimation { showConfirm = true }
     }
 }

@@ -67,7 +67,6 @@ struct ProjectsView: View {
 struct ProjectCard: View {
     let project: RFProject
     @EnvironmentObject var projectStore: ProjectStore
-    @State private var showActionSheet = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -89,7 +88,7 @@ struct ProjectCard: View {
                     .font(RFFont.footnote())
                     .foregroundColor(.rfTextSecondary)
                 Spacer()
-                Label(project.updatedAt, style: .date)
+                Text(project.updatedAt, style: .date)
                     .font(RFFont.footnote())
                     .foregroundColor(.rfTextDisabled)
             }
@@ -98,18 +97,17 @@ struct ProjectCard: View {
         .background(Color.rfCard)
         .cornerRadius(16)
         .rfCardShadow()
-        .swipeActions(edge: .trailing) {
-            Button(role: .destructive) {
-                withAnimation { projectStore.delete(project) }
-            } label: {
-                Label("Delete", systemImage: "trash")
-            }
+        .contextMenu {
             Button {
                 projectStore.archive(project)
             } label: {
                 Label(project.isArchived ? "Unarchive" : "Archive", systemImage: "archivebox")
             }
-            .tint(.rfOrange)
+            Button(role: .destructive) {
+                withAnimation { projectStore.delete(project) }
+            } label: {
+                Label("Delete", systemImage: "trash")
+            }
         }
     }
 }

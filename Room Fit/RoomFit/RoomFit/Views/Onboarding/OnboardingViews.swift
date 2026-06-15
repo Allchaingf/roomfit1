@@ -177,7 +177,7 @@ struct OnboardingScreen1: View {
             let angle = Double(i) * (360.0 / 12.0) * .pi / 180
             let dist = CGFloat.random(in: 60...100)
             return ParticleDot(
-                offset: CGSize(width: cos(angle) * dist, height: sin(angle) * dist),
+                offset: CGSize(width: CGFloat(cos(angle)) * dist, height: CGFloat(sin(angle)) * dist),
                 opacity: 1.0,
                 color: [Color.rfAccent, Color.rfError, Color.rfOrange, Color.rfWarning].randomElement()!
             )
@@ -228,7 +228,10 @@ struct OnboardingScreen2: View {
                 ZStack {
                     RoundedRectangle(cornerRadius: 8)
                         .fill(Color.rfAccent.opacity(0.05))
-                        .stroke(Color.rfAccentSoft.opacity(0.3), lineWidth: 2)
+                        .overlay(
+                            RoundedRectangle(cornerRadius: 8)
+                                .stroke(Color.rfAccentSoft.opacity(0.3), lineWidth: 2)
+                        )
                         .frame(width: 260, height: 200)
 
                     ForEach(furnitureItems.indices, id: \.self) { i in

@@ -114,7 +114,7 @@ struct RoomCard: View {
         .background(Color.rfCard)
         .cornerRadius(14)
         .rfCardShadow()
-        .swipeActions(edge: .trailing) {
+        .contextMenu {
             Button(role: .destructive) {
                 withAnimation { roomStore.deleteRoom(room) }
             } label: { Label("Delete", systemImage: "trash") }

@@ -79,7 +79,7 @@ struct TaskCard: View {
                     .strikethrough(task.isDone)
                 HStack(spacing: 8) {
                     if let due = task.dueDate {
-                        Label(due, style: .date)
+                        Text(due, style: .date)
                             .font(RFFont.caption())
                             .foregroundColor(task.isOverdue ? .rfError : .rfTextSecondary)
                     }
@@ -99,7 +99,7 @@ struct TaskCard: View {
         .background(Color.rfCard)
         .cornerRadius(14)
         .rfCardShadow()
-        .swipeActions(edge: .trailing) {
+        .contextMenu {
             Button(role: .destructive) { taskStore.delete(task) } label: { Label("Delete", systemImage: "trash") }
         }
         .sheet(isPresented: $showDetail) { TaskDetailView(task: task) }
@@ -359,13 +359,18 @@ struct RecordDetailView: View {
                     Button("Edit") { showEdit = true }
                         .buttonStyle(RFSecondaryButtonStyle())
 
-                    Button(addedTask ? "Task Added ✓" : "Create Task") {
-                        let task = RFTask(title: "Check: \(record.title)", projectId: record.projectId)
-                        taskStore.add(task)
-                        withAnimation { addedTask = true }
+                    if addedTask {
+                        Button("Task Added ✓") {}
+                            .buttonStyle(RFSecondaryButtonStyle())
+                            .disabled(true)
+                    } else {
+                        Button("Create Task") {
+                            let task = RFTask(title: "Check: \(record.title)", projectId: record.projectId)
+                            taskStore.add(task)
+                            withAnimation { addedTask = true }
+                        }
+                        .buttonStyle(RFPrimaryButtonStyle())
                     }
-                    .buttonStyle(addedTask ? RFSecondaryButtonStyle() : RFPrimaryButtonStyle())
-                    .disabled(addedTask)
 
                     Button("Duplicate") {
                         var copy = record
@@ -659,7 +664,7 @@ struct PhotoThumb: View {
                 Text(photo.caption).font(RFFont.caption()).foregroundColor(.rfTextSecondary).lineLimit(1)
             }
         }
-        .swipeActions(edge: .trailing) {
+        .contextMenu {
             Button(role: .destructive) { photoStore.delete(photo) } label: { Label("Delete", systemImage: "trash") }
         }
     }

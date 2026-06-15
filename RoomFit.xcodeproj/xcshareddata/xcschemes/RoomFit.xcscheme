@@ -15,7 +15,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "3A5702A62FC46DC700823163"
-               BuildableName = "Room Fit.app"
+               BuildableName = "RoomFit.app"
                BlueprintName = "RoomFit"
                ReferencedContainer = "container:RoomFit.xcodeproj">
             </BuildableReference>
@@ -45,7 +45,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "3A5702A62FC46DC700823163"
-            BuildableName = "Room Fit.app"
+            BuildableName = "RoomFit.app"
             BlueprintName = "RoomFit"
             ReferencedContainer = "container:RoomFit.xcodeproj">
          </BuildableReference>
@@ -62,7 +62,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "3A5702A62FC46DC700823163"
-            BuildableName = "Room Fit.app"
+            BuildableName = "RoomFit.app"
             BlueprintName = "RoomFit"
             ReferencedContainer = "container:RoomFit.xcodeproj">
          </BuildableReference>

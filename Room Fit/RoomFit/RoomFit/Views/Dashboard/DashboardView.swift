@@ -86,7 +86,7 @@ struct DashboardView: View {
                         SectionHeader(title: "Progress", icon: "chart.bar.fill")
                         ProgressSummaryCard(
                             done: taskStore.tasks.filter { $0.isDone }.count,
-                            total: max(taskStore.tasks.count, 1)
+                            total: taskStore.tasks.count
                         )
                     }
                     .padding(.horizontal, 18)
